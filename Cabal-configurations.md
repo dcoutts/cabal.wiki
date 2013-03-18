@@ -1,6 +1,6 @@
-# Cabal Configurations Progress
+**Imported from [Trac wiki](http://hackage.haskell.org/trac/hackage/wiki/CabalConfigurations)**; be wary of outdated information or markup mishaps.
 
-**Imported from the old Trac wiki**, may be outdated.
+# Cabal Configurations Progress
 
 On this page I (Thomas Schilling) will document some of the design
 decisions and my progress on implementing Cabal configurations. If
