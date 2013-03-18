@@ -1,5 +1,9 @@
 Currently the wiki is primarily content imported from the old wiki in Trac. As such, it is sorted into:
 
+## Things that have been read over and seem relevant and up-to-date (March 2013)
+
+* [Upgrading tests](https://github.com/haskell/cabal/wiki/Source-Guide)
+
 ## Things that are outdated but could use revival:
 
 * [Source Guide](https://github.com/haskell/cabal/wiki/Source-Guide)
