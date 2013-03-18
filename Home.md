@@ -2,21 +2,21 @@ Currently the wiki is primarily content imported from the old wiki in Trac. As s
 
 ## Things that have been read over and seem relevant and up-to-date (March 2013)
 
-* [cabal upload](cabal upload)
-* [Upgrading tests](Upgrading tests)
+* [cabal upload](wiki/cabal-upload)
+* [Upgrading tests](wiki/Upgrading-tests)
 
 ## Things that are outdated but could use revival:
 
-* [Source Guide](Source Guide)
-* [cabal-install](cabal-install)
+* [Source Guide](wiki/Source-Guide)
+* [cabal-install](wiki/cabal-install)
 
 ## Things that may or may not be worth reviving:
 
-* [Cabal 2](Cabal 2)
+* [Cabal 2](wiki/Cabal-2)
 
 ## Things probably of purely archival interest:
 
-* [Cabal configurations](Cabal configurations)
+* [Cabal configurations](wiki/Cabal-configurations)
 
 ----
 
