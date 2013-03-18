@@ -13,6 +13,7 @@ Currently the wiki is primarily content imported from the old wiki in Trac. As s
 ## Things that may or may not be worth reviving:
 
 * [Cabal 2](wiki/Cabal-2)
+* [Constraint Solving](wiki/Constraint-Solving)
 
 ## Things probably of purely archival interest:
 
