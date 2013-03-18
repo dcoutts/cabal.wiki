@@ -1,4 +1,4 @@
-Cabal used to be hosted in a darcs repository with an accompanying Trac for bugs and a wiki. However, the popularity of github was too much to resist, and the project was moved to git some time in April 2012 (cf.  16ed5a5a7dd6079f1aadb7db5d486604003e3697).
+Cabal used to be hosted in a darcs repository with an accompanying Trac for bugs and a wiki. However, the popularity of github was too much to resist, and the project was moved to git some time in April 2012 (cf.  [16ed5a5a](https://github.com/haskell/cabal/commit/16ed5a5a7dd6079f1aadb7db5d486604003e3697)).
 
 The issues were imported en masse. Unfortunately, the issue numbers didn't quite match up, so cross-references were broken. However, they're normally fewer than 10 apart, and each original Trac ID is included in the imported tickets, so it's generally possible to find what you were looking for by manually tweaking the ticket number.
 
