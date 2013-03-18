@@ -183,7 +183,7 @@ present.
 
 ### How to make Cabal more maintainable?
 
-(*2007-07-29*, CEST)
+*2007-07-29*, CEST
 
     23:34 <  nominolo> dcoutts: i don't know.  a CabalM monad?
     23:34 <     Igloo> It needs to either be something conditionals can talk about or to be something that can be build-depend'ed on, though
