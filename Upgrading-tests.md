@@ -1,6 +1,6 @@
 **Imported from [Trac wiki](http://hackage.haskell.org/trac/hackage/wiki/UpgradingTests)**; be wary of outdated information or markup mishaps.
 
-# Upgrading To the New Test Interface
+# Upgrading to the new test interface
 
 ## Why Upgrade?
 
@@ -35,10 +35,9 @@ executable that:
     otherwise.
 
 Your test suites likely already fit this model. However, if you are
-using an old version of
-[QuickCheck?](/trac/hackage/wiki/QuickCheck) or HUnit, your
+using an old version of `QuickCheck` or `HUnit`, your
 executable may not be returning the correct error code. Other test
-libraries, such as test-framework, handle this correctly; check the
+libraries, such as `test-framework`, handle this correctly; check the
 documentation if you're unsure.
 
 ### What Cabal Does For You
@@ -65,8 +64,8 @@ The old interface required you to implement user hooks telling
 Cabal how to run your test suites. In turn, this required you to
 use a custom setup script. All the information Cabal needs about
 your test suites is now specified in the package description
-(.cabal) file, so you should remove the runTests hook from your
-custom Setup.hs file.
+(`.cabal`) file, so you should remove the `runTests` hook from your
+custom `Setup.hs` file.
 
 If this was the only user hook you implemented, you can actually go
 back to using the default Setup.hs:
@@ -74,8 +73,8 @@ back to using the default Setup.hs:
     import Distribution.Simple
     main = defaultMain
 
-Then, you can use the Simple build type instead of Custom. In your
-.cabal file, the field
+Then, you can use the `Simple` build type instead of `Custom`. In your
+`.cabal` file, the field
 
     build-type: Custom
 
@@ -83,12 +82,12 @@ should become
 
     build-type: Simple
 
-Don't do this if you are still using a custom Setup.hs because you
+Don't do this if you are still using a custom `Setup.hs` because you
 have other user hooks!
 
 ### Convert Executable Sections
 
-Your test suite is likely included in your .cabal file as an
+Your test suite is likely included in your `.cabal` file as an
 executable section such as:
 
     executable test-foo
@@ -97,7 +96,7 @@ executable section such as:
         ...
 
 Your executable may vary; in particular, it might have some
-conditional blocks and a flag called something like tests. That
+conditional blocks and a flag called something like `tests`. That
 situation will be addressed shortly, but first, you must tell Cabal
 that this executable is actually a test. The section above would
 become:
@@ -110,14 +109,14 @@ become:
 
 The only thing that changes is the name of the section and the
 addition of the field type. Any build information field, such as
-build-depends, ghc-options, etc., that is permitted in an
-executable section is permitted here.
+`build-depends`, `ghc-options`, etc., that is permitted in an
+`executable` section is permitted here.
 
 ### Remove Conditionals
 
-If you were using a flag, such as tests, to control compilation of
+If you were using a flag, such as `tests`, to control compilation of
 your test suites, you should remove the flag and the conditional
-blocks it controlled. The test-suite sections should be written as
+blocks it controlled. The `test-suite` sections should be written as
 if tests are always enabled; Cabal will enable or disable them as
 appropriate.
 
