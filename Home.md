@@ -2,6 +2,7 @@ Currently the wiki is primarily content imported from the old wiki in Trac. As s
 
 ## Things that have been read over and seem relevant and up-to-date (March 2013)
 
+* [cabal upload](cabal upload)
 * [Upgrading tests](Upgrading tests)
 
 ## Things that are outdated but could use revival:
