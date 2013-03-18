@@ -2,16 +2,16 @@ Currently the wiki is primarily content imported from the old wiki in Trac. As s
 
 ## Things that have been read over and seem relevant and up-to-date (March 2013)
 
-* [Upgrading tests](Upgrading-tests)
+* [Upgrading tests](/haskell/cabal/wiki/Upgrading-tests)
 
 ## Things that are outdated but could use revival:
 
-* [Source Guide](Source-Guide)
-* [cabal-install](cabal-install)
+* [Source Guide](/haskell/cabal/wiki/Source-Guide)
+* [cabal-install](/haskell/cabal/wiki/cabal-install)
 
 ## Things probably of purely archival interest:
 
-* [Cabal configurations](Cabal-configurations)
+* [Cabal configurations](/haskell/cabal/wiki/Cabal-configurations)
 
 ----
 
