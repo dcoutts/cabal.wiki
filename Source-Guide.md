@@ -108,7 +108,7 @@ fewer dependencies the better.
     associated `BuildInfo` data that's used to build the library or exe.
     To further complicate things there is both a `PackageDescription` and
     a `GenericPackageDescription`. This distinction relates to
-    [Cabal configurations]().
+    [Cabal configurations](Cabal configurations).
     When we initially read a `.cabal` file we get a
     `GenericPackageDescription` which has all the conditional sections.
     Before actually building a package we have to decide on each
@@ -119,7 +119,7 @@ fewer dependencies the better.
 
 * **Distribution/PackageDescription/Configuration.hs** ([source](https://github.com/haskell/cabal/blob/master/Cabal/Distribution/PackageDescription/Configuration.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-PackageDescription-Configuration.html)):
     This is about the
-    [Cabal configurations]()
+    [Cabal configurations](Cabal configurations)
     feature. It exports `finalizePackageDescription` and
     `flattenPackageDescription` which are functions for converting
     `GenericPackageDescriptions` down to `PackageDescriptions`. It has code
@@ -190,7 +190,7 @@ fewer dependencies the better.
     can be associated with actions and run. It handles some common
     stuff automatically, like the `--`help and command line completion
     flags. It is designed to allow other tools make derived commands.
-    This feature is used heavily in [cabal-install]().
+    This feature is used heavily in [cabal-install](cabal-install).
 
 * **Distribution/Simple/InstallDirs.hs** ([source](https://github.com/haskell/cabal/blob/master/Cabal/Distribution/Simple/InstallDirs.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-Simple-InstallDirs.html)):
     This manages everything to do with where files get installed
@@ -231,7 +231,7 @@ fewer dependencies the better.
 * **Distribution/Simple/Utils.hs** ([source](https://github.com/haskell/cabal/blob/master/Cabal/Distribution/Simple/Utils.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-Simple-Utils.html)):
     A large and somewhat miscellaneous collection of utility
     functions used throughout the rest of the Cabal lib and in other
-    tools that use the Cabal lib like [cabal-install](). It has a very
+    tools that use the Cabal lib like [cabal-install](cabal-install). It has a very
     simple set of logging actions. It has low level functions for
     running programs, a bunch of wrappers for various directory and
     file functions that do extra logging.
@@ -382,7 +382,7 @@ fewer dependencies the better.
     flags and a `Command` that maps command line flags to and from the
     corresponding flags type. All the flags types are instances of
     `Monoid`, see
-    [http://www.haskell.org/pipermail/cabal-devel/2007-December/001509.html]()
+    [http://www.haskell.org/pipermail/cabal-devel/2007-December/001509.html](http://www.haskell.org/pipermail/cabal-devel/2007-December/001509.html)
     for an explanation. The types defined here get used in the front
     end and especially in `cabal-install` which has to do quite a bit of
     manipulating sets of command line flags. This is actually
