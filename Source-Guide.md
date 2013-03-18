@@ -1,5 +1,7 @@
 # Guide to the Cabal source code
 
+**Outdated:** Some of the below is true, some is not so fortunate. Use at your own risk.
+
 On first look the Cabal code seems large and intimidating. This
 page is intended to give you a head start in understanding it.
 
@@ -318,11 +320,8 @@ fewer dependencies the better.
     action but also some of the phases that make it up so that other
     tools can use just the bits they need. In particular the
     preparation of the tree of files to go into the source tarball is
-    separated from actually building the source tarball. The
-    `createArchive` action uses the external tar program and assumes that
-    it accepts the `-z` flag. Neither of these assumptions are valid on
-    Windows (see issue [#47](https://github.com/haskell/cabal/issues/47)).
-    The sdist action now also does some distribution QA checks.
+    separated from actually building the source tarball.
+    The sdist action also does some distribution QA checks.
 
 ### Compiler-specific modules
 
