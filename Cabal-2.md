@@ -1,4 +1,4 @@
-**Imported from [Trac wiki](http://hackage.haskell.org/trac/hackage/wiki/Cabal-2); be wary of outdated information or markup mishaps.
+**Imported from [Trac wiki](http://hackage.haskell.org/trac/hackage/wiki/Cabal-2)**; be wary of outdated information or markup mishaps.
 
 # Cabal 2.0
 
