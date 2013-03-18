@@ -1,6 +1,6 @@
-# Guide to the Cabal source code
+**Imported from [Trac wiki](http://hackage.haskell.org/trac/hackage/wiki/SourceGuide)**; be wary of outdated information or markup mishaps.
 
-**Outdated:** Some of the below is true, some is not so fortunate. Use at your own risk.
+# Guide to the Cabal source code
 
 On first look the Cabal code seems large and intimidating. This
 page is intended to give you a head start in understanding it.
