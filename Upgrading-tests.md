@@ -1,5 +1,3 @@
-**Imported from [Trac wiki](http://hackage.haskell.org/trac/hackage/wiki/UpgradingTests)**; be wary of outdated information or markup mishaps.
-
 # Upgrading to the new test interface
 
 ## Why Upgrade?
