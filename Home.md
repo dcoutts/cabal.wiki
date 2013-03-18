@@ -1,9 +1,14 @@
-Welcome to the cabal wiki!
+Currently the wiki is primarily content imported from the old wiki in Trac. As such, it is sorted into:
 
-Some content is imported from the old Trac wiki:
+## Things that are outdated but could use revival:
 
 * [Source Guide](https://github.com/haskell/cabal/wiki/Source-Guide)
-* [Cabal configurations](https://github.com/haskell/cabal/wiki/Cabal-configurations)
 * [cabal-install](https://github.com/haskell/cabal/wiki/cabal-install)
 
-but of course original contributions are welcome.
+## Things probably of purely archival interest:
+
+* [Cabal configurations](https://github.com/haskell/cabal/wiki/Cabal-configurations)
+
+----
+
+If you have something that doesn't fit into the above, feel free to make a new subheading.
