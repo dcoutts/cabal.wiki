@@ -7,8 +7,9 @@ Currently the wiki is primarily content imported from the old wiki in Trac. As s
 
 ## Things that are outdated but could use revival:
 
-* [Source Guide](wiki/Source-Guide)
 * [cabal-install](wiki/cabal-install)
+* [Custom build interface](wiki/Custom-build-interface)
+* [Source Guide](wiki/Source-Guide)
 
 ## Things that may or may not be worth reviving:
 
