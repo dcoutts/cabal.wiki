@@ -9,6 +9,10 @@ Currently the wiki is primarily content imported from the old wiki in Trac. As s
 * [Source Guide](Source Guide)
 * [cabal-install](cabal-install)
 
+## Things that may or may not be worth reviving:
+
+* [Cabal 2](Cabal 2)
+
 ## Things probably of purely archival interest:
 
 * [Cabal configurations](Cabal configurations)
