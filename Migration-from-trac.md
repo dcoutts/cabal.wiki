@@ -36,6 +36,7 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
 * [SCons](http://hackage.haskell.org/trac/hackage/wiki/SCons)
 * [SandboxedBuildsAndIsolatedEnvironments](http://hackage.haskell.org/trac/hackage/wiki/SandboxedBuildsAndIsolatedEnvironments)
 * [StableInterfaces](http://hackage.haskell.org/trac/hackage/wiki/StableInterfaces)
+* [WikiStart](http://hackage.haskell.org/trac/hackage/wiki/WikiStart)
 
 ### Things not part of the import:
 
@@ -49,5 +50,5 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
  * SandBox
  * TitleIndex
  * Trac\*
- * Wiki\*
+ * Wiki\* (apart from WikiStart)
 * TicketDifficulties is no longer relevant.
