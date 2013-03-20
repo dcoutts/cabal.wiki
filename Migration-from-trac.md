@@ -6,23 +6,23 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
 
 ### Things that have been read over and seem relevant and up-to-date (March 2013)
 
-* [cabal upload](cabal-upload)
-* [Upgrading tests](Upgrading-tests)
+* [[cabal upload]]
+* [[Upgrading tests]]
 
 ### Things that are outdated but could use revival:
 
-* [cabal-install](cabal-install)
-* [Custom build interface](Custom-build-interface)
-* [Source Guide](Source-Guide)
+* [[cabal-install]]
+* [[Custom build interface]]
+* [[Source Guide]]
 
 ### Things that may or may not be worth reviving:
 
-* [Cabal 2](Cabal-2)
-* [Constraint Solving](Constraint-Solving)
+* [[Cabal 2]]
+* [[Constraint Solving]]
 
 ### Things probably of purely archival interest:
 
-* [Cabal configurations](Cabal-configurations)
+* [[Cabal configurations]]
 
 ### Things not yet imported:
 
