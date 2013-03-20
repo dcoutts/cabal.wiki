@@ -8,6 +8,8 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
 
 * [[cabal upload]]
 * [[Upgrading tests]]
+* [[Package Environments]]
+* [[Sandboxed Builds and Isolated Environments]]
 
 ### Things that are outdated but could use revival:
 
@@ -31,10 +33,8 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
 * [ExtendingCabal](http://hackage.haskell.org/trac/hackage/wiki/ExtendingCabal)
 * [HBuild](http://hackage.haskell.org/trac/hackage/wiki/HBuild)
 * [PackageDescriptionSemantics](http://hackage.haskell.org/trac/hackage/wiki/PackageDescriptionSemantics)
-* [PackageEnvironments](http://hackage.haskell.org/trac/hackage/wiki/PackageEnvironments)
 * [RubyGems](http://hackage.haskell.org/trac/hackage/wiki/RubyGems)
 * [SCons](http://hackage.haskell.org/trac/hackage/wiki/SCons)
-* [SandboxedBuildsAndIsolatedEnvironments](http://hackage.haskell.org/trac/hackage/wiki/SandboxedBuildsAndIsolatedEnvironments)
 * [StableInterfaces](http://hackage.haskell.org/trac/hackage/wiki/StableInterfaces)
 * [WikiStart](http://hackage.haskell.org/trac/hackage/wiki/WikiStart)
 
