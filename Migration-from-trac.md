@@ -13,6 +13,7 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
 
 * [[cabal-install]]
 * [[Custom build interface]]
+* [[Dependency Analysis]]
 * [[Source Guide]]
 
 ### Things that may or may not be worth reviving:
@@ -26,7 +27,6 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
 
 ### Things not yet imported:
 
-* [DependencyAnalysis](http://hackage.haskell.org/trac/hackage/wiki/DependencyAnalysis)
 * [DependencyResolution](http://hackage.haskell.org/trac/hackage/wiki/DependencyResolution)
 * [ExtendingCabal](http://hackage.haskell.org/trac/hackage/wiki/ExtendingCabal)
 * [HBuild](http://hackage.haskell.org/trac/hackage/wiki/HBuild)
