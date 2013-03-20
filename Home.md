@@ -1,1 +1,1 @@
-Currently the wiki is primarily content [imported from the old wiki in Trac](wiki/Migration from trac). The home page hasn't been migrated yet.
+Currently the wiki is primarily content [[imported from the old wiki in Trac|Migration from trac]]. The home page hasn't been migrated yet.
