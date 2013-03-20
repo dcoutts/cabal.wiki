@@ -23,7 +23,7 @@ addition to building the package, to run tests and/or benchmarks.
 
 Current workflow (assuming that cabal repl exists):
 
-```
+```shell
 cabal configure --enable-tests --enable-benchmarks
 cabal install --only-dependencies  # does this pull in test/benchmark deps?
 cabal build
@@ -36,12 +36,12 @@ cabal repl
 ```
 
 Problems with current workflow:
- * Dependencies might be added/removed during development, forcing the developer to re-run configure --enable-tests --enable-benchmarks, cabal install --only-dependencies.
+ * Dependencies might be added/removed during development, forcing the developer to re-run `configure --enable-tests --enable-benchmarks`, `cabal install --only-dependencies`.
  * It's not possible to build the package without configuring it and install its dependencies, thus those should be implied by build.
  * It's not possible to run tests/benchmarks without first building the package, so building should be implied by running cabal test/bench.
 
 Ideal workflow:
-```
+```shell
 cabal build
 -or-
 cabal test
@@ -63,7 +63,7 @@ to use the modified version until the changes have been accepted
 upstream.
 
 Current workflow:
-```
+```shell
 cd dep
 cabal configure && cabal build
 cd pkg
@@ -77,7 +77,7 @@ Problems with current workflow:
  * Otherwise the same as in "Developer working on a single package"
 
 Ideal workflow (UI up for discussion):
-```
+```shell
 cabal build --package-root=$HOME/src  # Looks for additional packages here
 ```
 Similar for cabal test, cabal bench, and cabal repl
@@ -213,7 +213,7 @@ The obvious choice here is a config style file that represents as a file the sam
 ## Package environment file
 
 Straw man proposal
-```
+```shell
 inherit: ~/.cabal/config
 -- Or don't inherit to make an isolated environment
 
