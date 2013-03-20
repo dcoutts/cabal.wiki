@@ -2,7 +2,7 @@
 Before uploading, it first runs QA checks (cf. `cabal check`) to find 
 problems that might cause Hackage to reject the upload.
 
-It is part of the [cabal-install](cabal-install) command line tool.
+It is part of the [[cabal-install]] command line tool.
 
 ## Usage
 
