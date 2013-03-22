@@ -30,7 +30,6 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
 
 ### Things not yet imported:
 
-* [DependencyResolution](http://hackage.haskell.org/trac/hackage/wiki/DependencyResolution)
 * [ExtendingCabal](http://hackage.haskell.org/trac/hackage/wiki/ExtendingCabal)
 * [HBuild](http://hackage.haskell.org/trac/hackage/wiki/HBuild)
 * [PackageDescriptionSemantics](http://hackage.haskell.org/trac/hackage/wiki/PackageDescriptionSemantics)
