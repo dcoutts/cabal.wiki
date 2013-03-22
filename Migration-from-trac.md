@@ -7,6 +7,7 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
 ### Things that have been read over and seem relevant and up-to-date (March 2013)
 
 * [[cabal upload]]
+* [[Dependency Resolution]]
 * [[Upgrading tests]]
 * [[Package Environments]]
 * [[Sandboxed Builds and Isolated Environments]]
