@@ -1,4 +1,4 @@
-**Imported from [Trac wiki](http://hackage.haskell.org/trac/hackage/wiki/PackageEnvironments)**; be wary of outdated information or markup mishaps.
+**Imported from [Trac wiki](http://hackage.haskell.org/trac/hackage/wiki/SandboxedBuildsAndIsolatedEnvironments)**; be wary of outdated information or markup mishaps.
 
 This page contains various notes pertaining to the
 ["Sandboxed Builds and Isolated Environments"](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/refold/41002) GSoC 2012 project.
