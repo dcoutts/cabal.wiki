@@ -12,13 +12,13 @@ broad overview now until I have a chance to fill in all the details.
 Configure
 ---------
 
-* **Distribution/PackageDescription.hs** ([source](http://darcs.haskell.org/cabal/cabal/Distribution/PackageDescription.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-PackageDescription.html)): The first step is to make the necessary additions to
+* **Distribution/PackageDescription.hs** ([source](https://github.com/haskell/cabal/blob/master/Distribution/PackageDescription.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-PackageDescription.html)): The first step is to make the necessary additions to
     `PackageDescription`. However, a `PackageDescription` is really the
     ultimate product of the configure stage. In order for configuration
     to proceed correctly, `GenericPackageDescription` must also be
     updated so that flags can be resolved correctly.
 
-* **Distribution/PackageDescription/Parse.hs** ([source](http://darcs.haskell.org/cabal/cabal/Distribution/PackageDescription/Parse.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-PackageDescription.html)):   Before Cabal can configure packages with the extended package
+* **Distribution/PackageDescription/Parse.hs** ([source](https://github.com/haskell/cabal/blob/master/Distribution/PackageDescription/Parse.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-PackageDescription.html)):   Before Cabal can configure packages with the extended package
     description format, it needs to be able to parse it. Parsing starts
     in `parsePackageDescription`. You can refer to the test suite stanza
     parser as an example, but the executable stanza parser is simpler to
@@ -26,7 +26,7 @@ Configure
     because it's impossible to tell if the stanza is syntactically
     correct until the entire stanza has been parsed.)
 
-* **Distribution/PackageDescription/Configuration.hs** ([source](http://darcs.haskell.org/cabal/cabal/Distribution/PackageDescription/Configuration.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-PackageDescription-Configuration.html)):   This module provides `finalizePackageDescription`, which takes user
+* **Distribution/PackageDescription/Configuration.hs** ([source](https://github.com/haskell/cabal/blob/master/Distribution/PackageDescription/Configuration.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-PackageDescription-Configuration.html)):   This module provides `finalizePackageDescription`, which takes user
     flag settings and system information to produce a
     `PackageDescription` and proper flag settings from a
     `GenericPackageDescription`. Also important is
@@ -35,11 +35,11 @@ Configure
     need to modify both to populate the new `PackageDescription`. (TODO:
     This is a nontrivial step and deserves to be documented further.)
 
-* **Distribution/Simple/Setup.hs** ([source](http://darcs.haskell.org/cabal/cabal/Distribution/Simple/Setup.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-Simple-Setup.html)):   If your extension requires additional options to `cabal configure`,
+* **Distribution/Simple/Setup.hs** ([source](https://github.com/haskell/cabal/blob/master/Distribution/Simple/Setup.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-Simple-Setup.html)):   If your extension requires additional options to `cabal configure`,
     add them here. This file contains the declarations of all Cabal's
     command-line options.
 
-* **Distribution/Simple/Configure.hs** ([source](http://darcs.haskell.org/cabal/cabal/Distribution/Simple/Configure.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-Simple-Configure.html)):   Configuration starts in `configure`. The ultimate goal is to produce
+* **Distribution/Simple/Configure.hs** ([source](https://github.com/haskell/cabal/blob/master/Distribution/Simple/Configure.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-Simple-Configure.html)):   Configuration starts in `configure`. The ultimate goal is to produce
     a `LocalBuildInfo`. Each element of the `PackageDescription`
     (library, executable, test suite, benchmark, etc.) should have an
     entry in the `LocalBuildInfo`. If an element will not be built
@@ -51,7 +51,7 @@ Build
 
 The build phase is actually very simple compared to configuration.
 
-* **Distribution/Simple/Build.hs** ([source](http://darcs.haskell.org/cabal/cabal/Distribution/Simple/Build.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-Simple-Build.html)):   The build phase begins here. Most of the work is actually delegated
+* **Distribution/Simple/Build.hs** ([source](https://github.com/haskell/cabal/blob/master/Distribution/Simple/Build.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-Simple-Build.html)):   The build phase begins here. Most of the work is actually delegated
     to compiler-specific code elsewhere. Chances are that whatever you
     are building is either a library or an executable, so start by
     trying to emulate one of those processes if possible.
@@ -65,7 +65,7 @@ does. I can't really help you here!
 Sdist
 -----
 
-* **Distribution/Simple/SrcDist.hs** ([source](http://darcs.haskell.org/cabal/cabal/Distribution/Simple/SrcDist.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-Simple-SrcDist.html)):   The sdist phase is also pretty simple, just try to emulate Cabal's
+* **Distribution/Simple/SrcDist.hs** ([source](https://github.com/haskell/cabal/blob/master/Distribution/Simple/SrcDist.hs)) ([docs](http://www.haskell.org/cabal/release/cabal-latest/doc/API/Cabal/Distribution-Simple-SrcDist.html)):   The sdist phase is also pretty simple, just try to emulate Cabal's
     treatment of libraries or executables. Cabal packages each library
     or executable and the modules it depends upon. However,
     autogenerated modules must be removed from the list of depended-upon
