@@ -24,6 +24,7 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
 
 * [[Cabal 2]]
 * [[Constraint Solving]]
+* [[HBuild]]
 
 ### Things probably of purely archival interest:
 
@@ -31,7 +32,6 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
 
 ### Things not yet imported:
 
-* [HBuild](http://hackage.haskell.org/trac/hackage/wiki/HBuild)
 * [PackageDescriptionSemantics](http://hackage.haskell.org/trac/hackage/wiki/PackageDescriptionSemantics)
 * [RubyGems](http://hackage.haskell.org/trac/hackage/wiki/RubyGems)
 * [SCons](http://hackage.haskell.org/trac/hackage/wiki/SCons)
