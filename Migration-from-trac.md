@@ -20,6 +20,7 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
 * [[Extending Cabal]]
 * [[Package Description Semantics]]
 * [[Source Guide]]
+* [[Stable Interfaces]]
 
 ### Things that may or may not be worth reviving:
 
@@ -35,7 +36,6 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
 
 * [RubyGems](http://hackage.haskell.org/trac/hackage/wiki/RubyGems)
 * [SCons](http://hackage.haskell.org/trac/hackage/wiki/SCons)
-* [StableInterfaces](http://hackage.haskell.org/trac/hackage/wiki/StableInterfaces)
 * [WikiStart](http://hackage.haskell.org/trac/hackage/wiki/WikiStart)
 
 ### Things not part of the import:
