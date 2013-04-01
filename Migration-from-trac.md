@@ -2,7 +2,9 @@ Cabal used to be hosted in a darcs repository with an accompanying Trac for bugs
 
 The issues were imported en masse. Unfortunately, the issue numbers didn't quite match up, so cross-references were broken. However, they're normally fewer than 10 apart, and each original Trac ID is included in the imported tickets, so it's generally possible to find what you were looking for by manually tweaking the ticket number.
 
-The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-imported, but we have begun importing it page-by-page, updating syntax where necessary. While I'm looking at pages this closely, I've divided them into the following (purely provisional) categories:
+The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-imported, but what looked relevant has been copied over here page-by-page. There's an oddity in that I changed Pandoc versions mid-way through the import, so some things are in a slightly different style than others.
+
+I've divided the imported pages into the following (purely provisional) categories:
 
 ### Things that have been read over and seem relevant and up-to-date (March 2013)
 
@@ -33,12 +35,7 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
 
 * [[Cabal configurations]]
 
-### Things not yet imported:
-
-* [SCons](http://hackage.haskell.org/trac/hackage/wiki/SCons)
-* [WikiStart](http://hackage.haskell.org/trac/hackage/wiki/WikiStart)
-
-### Things not part of the import:
+### Things not imported:
 
 * HackageDB/\*
 * Trac stuff:
@@ -50,5 +47,6 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
  * SandBox
  * TitleIndex
  * Trac\*
- * Wiki\* (apart from WikiStart)
+ * Wiki\*
+  * WikiStart isn't really Trac stuff, but it's really too Hackagey to make sense here.
 * TicketDifficulties is no longer relevant.
