@@ -19,6 +19,7 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
 * [[Dependency Analysis]]
 * [[Extending Cabal]]
 * [[Package Description Semantics]]
+* [[RubyGems]]
 * [[Source Guide]]
 * [[Stable Interfaces]]
 
@@ -34,7 +35,6 @@ The [wiki](http://hackage.haskell.org/trac/hackage/wiki/WikiStart) was not mass-
 
 ### Things not yet imported:
 
-* [RubyGems](http://hackage.haskell.org/trac/hackage/wiki/RubyGems)
 * [SCons](http://hackage.haskell.org/trac/hackage/wiki/SCons)
 * [WikiStart](http://hackage.haskell.org/trac/hackage/wiki/WikiStart)
 
