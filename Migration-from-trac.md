@@ -23,13 +23,13 @@ I've divided the imported pages into the following (purely provisional) categori
 * [[Package Description Semantics]]
 * [[RubyGems]]
 * [[Source Guide]]
-* [[Stable Interfaces]]
 
 ### Things that may or may not be worth reviving:
 
 * [[Cabal 2]]
 * [[Constraint Solving]]
 * [[HBuild]]
+* [[Stable Interfaces]]
 
 ### Things probably of purely archival interest:
 
