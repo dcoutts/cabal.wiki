@@ -1,7 +1,6 @@
 **Imported from [Trac wiki](http://hackage.haskell.org/trac/hackage/wiki/StableInterfaces)**; be wary of outdated information or markup mishaps.
 
-Stable Interfaces
-=================
+Possibly obsoleted by the [Stability of Cabal Interfaces section of the user guide](http://www.haskell.org/cabal/users-guide/misc.html#stability-of-cabal-interfaces)
 
 Cabal
 -----
