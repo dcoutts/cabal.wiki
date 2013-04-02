@@ -49,4 +49,5 @@ I've divided the imported pages into the following (purely provisional) categori
  * Trac\*
  * Wiki\*
   * WikiStart isn't really Trac stuff, but it's really too Hackagey to make sense here.
+* SCons seemed too short to bother with.
 * TicketDifficulties is no longer relevant.
