@@ -14,6 +14,7 @@ The [Cabal website](http://www.haskell.org/cabal/) has a bunch of documentation 
 
 General information:
 
+* [[Style guide]]
 * Have a look at the content [[migrated from the Hackage Trac wiki|Migration from trac]].
 
 For asking questions:
