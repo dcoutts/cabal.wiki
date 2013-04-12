@@ -10,6 +10,10 @@ Cabal is a **C**ommon **A**rchitecture for **B**uilding **A**pplications and **L
 
 The [Cabal website](http://www.haskell.org/cabal/) has a bunch of documentation and related resources, including the [user guide](http://www.haskell.org/cabal/users-guide/), and is probably where anyone interested in *using* Cabal should go for help.
 
+Here are some things which haven't made their way into the User's Guide yet:
+
+* [[Upgrading tests]]
+
 ## Resources for developers
 
 General information:
