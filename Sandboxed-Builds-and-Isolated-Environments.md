@@ -53,7 +53,7 @@ Building unreleased-package...
 Building...
 ```
 
-## Revise the UI (TODO)
+## Revise the UI (DONE)
 
 The `cabal sandbox init` subcommand will be replaced by a `--sandbox` flag to `--configure`; `--link-source` will be also made a `--configure` option. The `configure`, `build`, `test`, `bench` and `install` commands will be made aware of whether there is an sandbox active.
 
