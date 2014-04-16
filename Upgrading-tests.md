@@ -68,8 +68,10 @@ custom `Setup.hs` file.
 If this was the only user hook you implemented, you can actually go
 back to using the default Setup.hs:
 
-    import Distribution.Simple
-    main = defaultMain
+```````````````````haskell
+import Distribution.Simple
+main = defaultMain
+``````````````````````````
 
 Then, you can use the `Simple` build type instead of `Custom`. In your
 `.cabal` file, the field
