@@ -1,6 +1,6 @@
 # Upgrading to the new test interface
 
-## Why Upgrade?
+## Why upgrade?
 
 If you wrote a package with test suites before Cabal made it easy,
 you're probably now seeing a message like this:
@@ -21,7 +21,7 @@ interface and demonstrate their equivalents in the new interface.
 Inevitably, some patterns will be missed; for that reason,
 contributions to this wiki are encouraged.
 
-### What Cabal Expects
+### What Cabal expects
 
 Cabal expects that each of your test suites compiles to a single
 executable that:
@@ -38,7 +38,7 @@ executable may not be returning the correct error code. Other test
 libraries, such as `test-framework`, handle this correctly; check the
 documentation if you're unsure.
 
-### What Cabal Does For You
+### What Cabal does for you
 
 So far, it sounds like business as usual. Why upgrade the test
 interface? Here's what Cabal will do for you:
@@ -54,9 +54,9 @@ interface? Here's what Cabal will do for you:
 As you can see, Cabal can manage the overhead of maintaining test
 suites for you.
 
-## How To Upgrade
+## How to upgrade
 
-### Remove User Hooks
+### Remove user hooks
 
 The old interface required you to implement user hooks telling
 Cabal how to run your test suites. In turn, this required you to
@@ -85,7 +85,7 @@ should become
 Don't do this if you are still using a custom `Setup.hs` because you
 have other user hooks!
 
-### Convert Executable Sections
+### Convert executable sections
 
 Your test suite is likely included in your `.cabal` file as an
 executable section such as:
@@ -112,7 +112,7 @@ addition of the field type. Any build information field, such as
 `build-depends`, `ghc-options`, etc., that is permitted in an
 `executable` section is permitted here.
 
-### Remove Conditionals
+### Remove conditionals
 
 If you were using a flag, such as `tests`, to control compilation of
 your test suites, you should remove the flag and the conditional
