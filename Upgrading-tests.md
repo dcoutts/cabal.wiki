@@ -121,12 +121,17 @@ appropriate.
 
 ### Enjoy!
 
-That's it! Building and testing your package requires only a minor
-change to your workflow:
+That's it! If you use the `cabal` tool, you can install your test's
+dependencies with
 
-    $ cabal configure --enable-tests
-    $ cabal build
+    $ cabal install --enable-tests --only-dependencies
+
+To test your package, just do
+
     $ cabal test
 
-By default, Cabal configures packages with tests disabled;
-obviously, `cabal configure --disable-tests` does the same.
+`cabal` will automatically enable tests, rebuild your package
+(if required) and run the test suites. If you need to configure
+your package manually, you can also enable tests with
+
+    $ cabal configure --enable-tests
