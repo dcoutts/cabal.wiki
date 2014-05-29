@@ -108,8 +108,7 @@ become:
         ...
 
 The only thing that changes is the name of the section and the
-addition of the field type. Any build information field, such as
-`build-depends`, `ghc-options`, etc., that is permitted in an
+addition of the field type. Any [build information](http://www.haskell.org/cabal/users-guide/developing-packages.html#build-information) field that is permitted in an
 `executable` section is permitted here.
 
 ### Remove conditionals
