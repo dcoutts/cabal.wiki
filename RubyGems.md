@@ -41,15 +41,15 @@ out](http://haskell.org/pipermail/haskell-cafe/2008-January/037370.html)
 that the HaskageDB home page needs to be re-written with the new user
 base in mind.
 
-RubyForge
+RubyGems.org
 ----------
 
-RubyForge provides project hosting and distribution for gems. So it's
+[RubyGems.org](https://rubygems.org/) provides project hosting and distribution for gems. So it's
 best compared to HackageDB and code.haskell.org.
 
 ### Gems server
 
-RubyForge is not the only gems server. It is possible to run one's own
+RubyGems.org is not the only gems server. It is possible to run one's own
 gems server. While it's possible to run a HackageDB server we have not
 made it especially easy to do so yet. It looks like a gems server is
 just an http server with a directory of gems files and an index file.
