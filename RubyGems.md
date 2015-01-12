@@ -98,20 +98,10 @@ It provides the following
 Versioning
 ----------
 
-[Version numbers](http://rubygems.org/read/chapter/16) are just like
+[Version numbers](http://guides.rubygems.org/specification-reference/#version) are just like
 Cabal version numbers. Package names, versions and version range
 dependencies are very similar between Cabal and gems. Version
 constraints can be specified with the usual equality and comparison
 operators.
 
-There is a [versioning policy](http://rubygems.org/read/chapter/7). It
-is not enforced though it is recommended. There is a special version
-dependency construct to support it. Like the proposed Cabal [package
-versioning
-policy](http://haskell.org/haskellwiki/Package_versioning_policy), it is
-based on the idea that the version number tells us something about the
-API compatability. If we have tested with package foo-2.2.0, we could
-use an "optimistic" version dependency of `foo >= 2.2.0`, or we could
-use a "pessimestic" dependency of `foo >= 2.2.0 && < 2.3`. Gems allows
-the latter to be written as `foo ~> 2.2`. Something similar has been
-posposed for Cabal, with the syntax `foo == 2.2.*`.
+No versioning policy is enforced but RubyGems team [urges to follow Semantic Versioning](http://guides.rubygems.org/patterns/#semantic-versioning).
