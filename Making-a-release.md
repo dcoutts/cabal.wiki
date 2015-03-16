@@ -52,6 +52,10 @@ cabal upload dist/Cabal-$(VERSION).tar.gz
 # Tag the release.
 git tag Cabal-v$(VERSION)
 git push && git push --tags
+
+# Update the website. Change the links in download.html to point to the latest release.
+ssh haskell.org
+$EDITOR /home/web/haskell.org/cabal/download.html
 ```
 
 ## Make a release of cabal-install, the executable
