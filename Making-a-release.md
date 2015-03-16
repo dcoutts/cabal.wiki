@@ -40,6 +40,8 @@ git commit -am "Bump Cabal version number to v$(VERSION)"
 cabal sandbox init
 cabal clean
 cabal install --enable-tests --only-dependencies
+cabal configure --enable-tests
+cabal build
 cabal test
 
 # Push to the build bot (https://travis-ci.org/haskell/cabal) and wait for the results.
