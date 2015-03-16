@@ -1,9 +1,9 @@
 ## Pre-work
 You will need to to
 
- * have SSH access to haskell.org,
- * be in the cabal group on that server, and
- * be listed of the Cabal and cabal-install packages on Hackage.
+ * have SSH access to haskell.org (ask admin@haskell.org),
+ * be in the cabal group on that server (ask admin@haskell.org), and
+ * be listed of the Cabal and cabal-install packages on Hackage (ask one of the existing maintainers).
 
 ```sh
 # Check out the major branch you're making a release based on (you might need -b if it doesn't exist).
