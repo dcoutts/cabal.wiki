@@ -37,7 +37,10 @@ $EDITOR Makefile
 git commit -am "Bump Cabal version number to v$(VERSION)"
 
 # Make sure that the library builds and that the tests pass.
-cabal clean && cabal test
+cabal sandbox init
+cabal clean
+cabal install --enable-tests --only-dependencies
+cabal test
 
 # Push to the build bot (https://travis-ci.org/haskell/cabal) and wait for the results.
 # This exercises additional GHC versions.
