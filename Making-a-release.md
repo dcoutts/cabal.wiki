@@ -68,3 +68,62 @@ $EDITOR /home/web/haskell.org/cabal/download.html
 ```
 
 ## Make a release of cabal-install, the executable
+
+Make sure the corresponding Cabal library version (e.g. the one you built above) is installed before you start.
+
+```sh
+# The version you're releasing.
+export VERSION=X.YY.M.P
+
+# Check what's new since the previous release of Cabal.
+git log cabal-install-v<previous release>.. -- cabal-install/
+
+# Update the changelog by summarizing the above commit log (feel free to editorialize).
+cd cabal-install
+$EDITOR changelog
+
+# Bump the version number (depending on if this is a major, minor, or patch release).
+# You might need to bump the dependency on Cabal as well, if this cabal-install release
+# should accompany a new major Cabal release.
+$EDITOR cabal-install.cabal
+$EDITOR bootstrap.sh
+
+# Commit the changes.
+git commit -am "Bump cabal-install version number to v$(VERSION)"
+
+# Make sure that the executable builds.
+cabal sandbox init
+#cabal sandbox add-source ../Cabal  # If you're building against in-tree Cabal
+cabal clean
+cabal install --only-dependencies
+cabal configure
+cabal build
+
+# Make sure bootstrapping works.
+cabal sdist
+cp dist/cabal-install-$(VERSION).tar.gz /tmp
+pushd /tmp
+tar zxf cabal-install-$(VERSION).tar.gz 
+cd cabal-install-$(VERSION)
+sh bootstrap.sh 
+popd
+
+# Push to the build bot (https://travis-ci.org/haskell/cabal) and wait for the results.
+# This exercises additional GHC versions.
+git push
+
+# Upload to Hackage.
+cabal upload dist/cabal-install-$(VERSION).tar.gz
+
+# Tag the release.
+git tag cabal-install-v$(VERSION)
+git push && git push --tags
+
+# Update the website. Change the links in download.html to point to the latest release.
+ssh haskell.org
+export VERSION=X.YY.M.P
+mkdir /home/web/haskell.org/cabal/release/cabal-install-$(VERSION)
+wget -P /home/web/haskell.org/cabal/release/cabal-install-$(VERSION) \
+  http://hackage.haskell.org/package/cabal-install-$(VERSION)/cabal-install-$(VERSION).tar.gz
+$EDITOR /home/web/haskell.org/cabal/download.html
+```
