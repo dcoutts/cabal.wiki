@@ -25,7 +25,8 @@ export VERSION=X.YY.M.P
 # Check what's new since the previous release of Cabal.
 git log Cabal-v<previous release>.. -- Cabal/
 
-# Update the changelog by summarizing the above commit log (feel free to editorialize).
+# Update the changelog by summarizing the above commit log (feel free to
+# editorialize).
 cd Cabal
 $EDITOR changelog
 
@@ -44,8 +45,8 @@ cabal configure --enable-tests
 cabal build
 cabal test
 
-# Push to the build bot (https://travis-ci.org/haskell/cabal) and wait for the results.
-# This exercises additional GHC versions.
+# Push to the build bot (https://travis-ci.org/haskell/cabal) and wait for
+# the results. This exercises additional GHC versions.
 git push
 
 # Update the Makefile for the release (KIND=cabal-latest, SSH_USER=<you>).
@@ -78,13 +79,14 @@ export VERSION=X.YY.M.P
 # Check what's new since the previous release of Cabal.
 git log cabal-install-v<previous release>.. -- cabal-install/
 
-# Update the changelog by summarizing the above commit log (feel free to editorialize).
+# Update the changelog by summarizing the above commit log (feel free to
+# editorialize).
 cd cabal-install
 $EDITOR changelog
 
-# Bump the version number (depending on if this is a major, minor, or patch release).
-# You might need to bump the dependency on Cabal as well, if this cabal-install release
-# should accompany a new major Cabal release.
+# Bump the version number (depending on if this is a major, minor, or patch
+# release). You might need to bump the dependency on Cabal as well, if this
+# cabal-install release should accompany a new major Cabal release.
 $EDITOR cabal-install.cabal
 $EDITOR bootstrap.sh
 
@@ -108,8 +110,8 @@ cd cabal-install-$(VERSION)
 sh bootstrap.sh 
 popd
 
-# Push to the build bot (https://travis-ci.org/haskell/cabal) and wait for the results.
-# This exercises additional GHC versions.
+# Push to the build bot (https://travis-ci.org/haskell/cabal) and wait for
+# the results. This exercises additional GHC versions.
 git push
 
 # Upload to Hackage.
