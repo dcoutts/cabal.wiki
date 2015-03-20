@@ -35,7 +35,7 @@ $EDITOR Cabal.cabal
 $EDITOR Makefile
 
 # Commit the changes.
-git commit -am "Bump Cabal version number to v$(VERSION)"
+git commit -am "Bump Cabal version number to v${VERSION}"
 
 # Make sure that the library builds and that the tests pass.
 cabal sandbox init
@@ -57,10 +57,10 @@ $EDITOR Makefile
 make release
 
 # Upload the tarball to Hackage as well.
-cabal upload dist/Cabal-$(VERSION).tar.gz
+cabal upload dist/Cabal-${VERSION}.tar.gz
 
 # Tag the release.
-git tag -a -s -m "Cabal $(VERSION)" Cabal-v$(VERSION)
+git tag -a -s -m "Cabal ${VERSION}" Cabal-v${VERSION}
 git push && git push --tags
 
 # Update the website. Change the links in download.html to point to the latest release.
@@ -91,7 +91,7 @@ $EDITOR cabal-install.cabal
 $EDITOR bootstrap.sh
 
 # Commit the changes.
-git commit -am "Bump cabal-install version number to v$(VERSION)"
+git commit -am "Bump cabal-install version number to v${VERSION}"
 
 # Make sure that the executable builds.
 cabal sandbox init
@@ -103,10 +103,10 @@ cabal build
 
 # Make sure bootstrapping works.
 cabal sdist
-cp dist/cabal-install-$(VERSION).tar.gz /tmp
+cp dist/cabal-install-${VERSION}.tar.gz /tmp
 pushd /tmp
-tar zxf cabal-install-$(VERSION).tar.gz 
-cd cabal-install-$(VERSION)
+tar zxf cabal-install-${VERSION}.tar.gz 
+cd cabal-install-${VERSION}
 sh bootstrap.sh 
 popd
 
@@ -115,17 +115,17 @@ popd
 git push
 
 # Upload to Hackage.
-cabal upload dist/cabal-install-$(VERSION).tar.gz
+cabal upload dist/cabal-install-${VERSION}.tar.gz
 
 # Tag the release.
-git tag -a -s "cabal-install $(VERSION)" cabal-install-v$(VERSION)
+git tag -a -s "cabal-install ${VERSION}" cabal-install-v${VERSION}
 git push && git push --tags
 
 # Update the website. Change the links in download.html to point to the latest release.
 ssh haskell.org
 export VERSION=X.YY.M.P
-mkdir /home/web/haskell.org/cabal/release/cabal-install-$(VERSION)
-wget -P /home/web/haskell.org/cabal/release/cabal-install-$(VERSION) \
-  http://hackage.haskell.org/package/cabal-install-$(VERSION)/cabal-install-$(VERSION).tar.gz
+mkdir /home/web/haskell.org/cabal/release/cabal-install-${VERSION}
+wget -P /home/web/haskell.org/cabal/release/cabal-install-${VERSION} \
+  http://hackage.haskell.org/package/cabal-install-${VERSION}/cabal-install-${VERSION}.tar.gz
 $EDITOR /home/web/haskell.org/cabal/download.html
 ```
