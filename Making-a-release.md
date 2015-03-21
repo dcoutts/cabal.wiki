@@ -102,6 +102,7 @@ $EDITOR bootstrap.sh
 git commit -am "Bump cabal-install version number to v${VERSION}"
 
 # Make sure that the executable builds.
+cabal update
 cabal sandbox init
 #cabal sandbox add-source ../Cabal  # If you're building against in-tree Cabal
 cabal clean
