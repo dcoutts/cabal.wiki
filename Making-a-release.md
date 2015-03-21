@@ -1,9 +1,14 @@
 ## Pre-work
 You will need to to
 
- * have SSH access to haskell.org (ask admin@haskell.org),
+ * have SFTP access to wiki.haskell.org (ask admin@haskell.org),
  * be in the cabal group on that server (ask admin@haskell.org), and
  * be listed as a maintainer of the Cabal and cabal-install packages on Hackage (ask one of the existing maintainers).
+
+Also ensure that you have the following setup:
+  * A GPG key - for signing the release tags. Check with `gpg --list-keys`
+  * GHC and the profiling libraries installed
+    * Under Ubuntu you can install these from this PPA https://launchpad.net/~hvr/+archive/ubuntu/ghc `apt-get install ghc-7.8.4 ghc-7.8.4-prof`
 
 ```sh
 # Check out the major branch you're making a release based on (you might need -b if it doesn't exist).
@@ -46,7 +51,7 @@ cabal build
 cabal test
 
 # Push to the build bot (https://travis-ci.org/haskell/cabal) and wait for
-# the results. This exercises additional GHC versions.
+# the results. This exercises additional GHC versions and can take a couple of hours.
 git push
 
 # Update the Makefile for the release (KIND=cabal-latest, SSH_USER=<you>).
@@ -54,18 +59,21 @@ git push
 $EDITOR Makefile
 
 # Make the release (includes uploading the tarball to haskell.org/cabal).
-make release
+make release-new
+# TODO(rthomas) The `-latest` symlinks still need to be updated, this is a bit of a pain with sftp.
 
 # Upload the tarball to Hackage as well.
 cabal upload dist/Cabal-${VERSION}.tar.gz
 
-# Tag the release.
+# Tag the release - you will need to unlock your GPG key to sign this (you should be prompted)
 git tag -a -s -m "Cabal ${VERSION}" Cabal-v${VERSION}
 git push && git push --tags
 
 # Update the website. Change the links in download.html to point to the latest release.
-ssh haskell.org
-$EDITOR /home/web/haskell.org/cabal/download.html
+# ssh haskell.org
+# $EDITOR /home/web/haskell.org/cabal/download.html
+# TODO(rthomas) - This needs to be downloaded with sftp, edited and then uploaded again...
+
 ```
 
 ## Make a release of cabal-install, the executable
