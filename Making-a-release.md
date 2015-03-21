@@ -131,10 +131,13 @@ git tag -a -s "cabal-install ${VERSION}" cabal-install-v${VERSION}
 git push && git push --tags
 
 # Update the website. Change the links in download.html to point to the latest release.
-ssh haskell.org
-export VERSION=X.YY.M.P
-mkdir /home/web/haskell.org/cabal/release/cabal-install-${VERSION}
-wget -P /home/web/haskell.org/cabal/release/cabal-install-${VERSION} \
-  http://hackage.haskell.org/package/cabal-install-${VERSION}/cabal-install-${VERSION}.tar.gz
-$EDITOR /home/web/haskell.org/cabal/download.html
+sftp cabal-site@wiki.haskell.org
+cd cabal/release
+mkdir cabal-install-$(VERSION)
+lcd dist
+put cabal-install-$(VERSION)
+# TODO(rthomas) the cabal-install-latest symlink still needs to be updated
+
+# Update the download.html page
+
 ```
