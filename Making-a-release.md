@@ -127,7 +127,7 @@ git push
 cabal upload dist/cabal-install-${VERSION}.tar.gz
 
 # Tag the release.
-git tag -a -s "cabal-install ${VERSION}" cabal-install-v${VERSION}
+git tag -a -s -m "cabal-install ${VERSION}" cabal-install-v${VERSION}
 git push && git push --tags
 
 # Update the website. Change the links in download.html to point to the latest release.
