@@ -1,3 +1,5 @@
+For background, see https://github.com/haskell/cabal/pull/2531.
+
 NOTE: When trying to resolve these packages, I asked both the topdown solver and the modular to install _any_ version of the below packages (whichever version they could make work). Below I list the versions that the top-down solver picked.
 
 ```
