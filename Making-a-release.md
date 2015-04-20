@@ -134,6 +134,7 @@ git push && git push --tags
 sftp cabal-site@wiki.haskell.org
 cd cabal/release
 mkdir cabal-install-$(VERSION)
+cd cabal-install-$(VERSION)
 lcd dist
 put cabal-install-$(VERSION)
 # TODO(rthomas) the cabal-install-latest symlink still needs to be updated
