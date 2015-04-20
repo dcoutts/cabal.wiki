@@ -136,7 +136,7 @@ cd cabal/release
 mkdir cabal-install-$(VERSION)
 cd cabal-install-$(VERSION)
 lcd dist
-put cabal-install-$(VERSION)
+put cabal-install-$(VERSION).tar.gz
 # TODO(rthomas) the cabal-install-latest symlink still needs to be updated
 
 # Update the download.html page
