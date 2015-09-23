@@ -15,3 +15,5 @@ Feel free to expand individual bullet points into full (linked) pages or tickets
 * Include-able Common Stanzas [`#2832`](https://github.com/haskell/cabal/issues/2832)
 
   Allow to reduce duplication by moving common definitions to includable `common` stanzas which can then be included from other stanzas.
+
+* `cabal {build,test,bench}` already automatically re`configure`s. Extend the automatism by adding convenience `--install-dependencies` flags (which can be abbreviated to e.g. `--install`) to `cabal {build,test,bench}`. Maybe have a configuration setting in `~/.cabal/config` to enable this mode of operation by default (as it's too controversial to have this on by default for everyone, so give people a choice and postpone a change of default till there's consensus to change)
