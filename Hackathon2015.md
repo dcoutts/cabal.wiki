@@ -24,6 +24,6 @@ Feel free to expand individual bullet points into full (linked) pages or tickets
 
 ----
 
-* Implement (opt-in) automatic installation of build-deps for `cabal {build,test,bench}`
+* (Opt-in) automatic installation of build-deps for `cabal {build,test,bench}`
 
   `cabal {build,test,bench}` already automatically re`configure`s. Extend the automatism by adding convenience `--install-dependencies`/`--dependencies-install` flags (which can be abbreviated to e.g. `--install` or maybe `--dep`) to `cabal {build,test,bench}`. Maybe have a configuration setting in `~/.cabal/config` to enable this mode of operation by default (as it's too controversial to have this on by default for everyone, so give people a choice and postpone a change of default till there's consensus to change)
