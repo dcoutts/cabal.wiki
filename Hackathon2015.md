@@ -8,9 +8,9 @@ Feel free to expand individual bullet points into full (linked) pages or tickets
 
   Anyone considering this should feel empowered to make decisions. You could decide to start from scratch with a new structure and just pinch material from the existing docs. You might want to fully split into tutorial and reference.
 
-* A man page for `cabal-install`.
+* A man page for `cabal-install` [`#848`](https://github.com/haskell/cabal/issues/848)
 
-  `cabal-install` has been lacking a man page since forever (see #848). Would be nice to add one, perhaps auto-generated from `--help` output by `cabal-install` itself. Or `cabal help foo` could show a man page, like `git help` does.
+  `cabal-install` has been lacking a man page since forever. Would be nice to add one, perhaps auto-generated from `--help` output by `cabal-install` itself. Or `cabal help foo` could show a man page, like `git help` does.
 
 * Include-able Common Stanzas [`#2832`](https://github.com/haskell/cabal/issues/2832)
 
