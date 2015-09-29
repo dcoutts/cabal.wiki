@@ -26,7 +26,7 @@ Prior to Backpack, ComponentInstanceId is the primary key in the installed packa
 
 ## Make install paths determined per component
 
-See #2836.
+See https://github.com/haskell/cabal/issues/2836
 
 ## Introduce indefinite/instantiated entries in the installed package database
 
