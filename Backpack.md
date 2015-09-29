@@ -24,6 +24,10 @@ PR https://github.com/haskell/cabal/pull/2846 replaces InstalledPackageId and Pa
 
 Prior to Backpack, ComponentInstanceId is the primary key in the installed package database.
 
+## Make install paths determined per component
+
+See #2836.
+
 ## Introduce indefinite/instantiated entries in the installed package database
 
 Backpack requires two new types of entry in the installed package database:
@@ -33,3 +37,5 @@ Backpack requires two new types of entry in the installed package database:
 2. An instantiated unit is the result of taking an indefinite unit and filling in all of its holes, so that we can now generate object code for the unit. In general, there may be multiple instantiations of a single indefinite unit, so a ComponentInstanceId DOES NOT uniquely identify such instantiated units.  Instead, GHC's UnitKey (InstalledUnitId) is used to identify these.
 
 When Cabal does dependency resolution, it looks at a subset of the database including installed indefinite units and installed units (with no holes): instantiated units are ignored (it is covered by the indefinite unit.) Put differently, as far as Cabal is concerned, ComponentInstanceIds are the primary key of the database, InstalledUnitIds don't exist (except insofar as much as Cabal is a build tool and has to know how to register units.) For GHC's part, when it is compiling packages, it only cares about InstalledUnitIds; however, when it is typechecking it cares about ComponentInstanceIds.
+
+Instantiated units get special handling for install paths: their installation is rooted in the indefinite package's install dir, but with an extra directory hierarchy per InstalledUnitId.
