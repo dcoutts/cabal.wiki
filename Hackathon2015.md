@@ -5,6 +5,8 @@ Feel free to expand individual bullet points into full (linked) pages or tickets
 # Strategicly important projects
 Mostly Cabal Hell and related.
 
+----
+
 * Enabling Cabal library refactoring
 
   The Cabal library has some strong stability constraints that have prevented us from making certain kids of cleanups that would break APIs. In particular `Setup.hs` scripts historically had no mechanism to say which version of the Cabal library they needed.
