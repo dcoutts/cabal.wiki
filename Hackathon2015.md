@@ -50,6 +50,7 @@ Mostly Cabal Hell and related.
 
     * The existing code needs to be extended and made more mature so that it can replace the existing code paths.
     * Building on top of the new `cabal build` code to support `cabal {repl,test,run,haddock}` etc.
+    * New cabal project file system
     * Implementing new UI semantics for `cabal install`
     * Adjusting `cabal configure` for a stateless UI style.
     * Merging code into the main branch.
