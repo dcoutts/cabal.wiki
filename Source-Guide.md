@@ -18,8 +18,8 @@ The modules can be roughly divided into two groups:
 ## Size
 
 According to [SLOCCount](http://www.dwheeler.com/sloccount/) Cabal
-is currently about 8,500 lines of code. This breaks down as about
-3,000 lines for the declarative part and about 5,500 for the active
+is currently about 23,500 lines of code. This breaks down as about
+7,000 lines for the declarative part and about 16,500 for the active
 part. Most modules are less than a few hundred lines, though there
 are a couple monsters nearer 1,000 lines.
 
