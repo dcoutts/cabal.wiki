@@ -98,6 +98,10 @@ Mostly Cabal Hell and related.
 
 ----
 
+* Add HTTP support to `cabal sandbox add-source` [#2769](https://github.com/haskell/cabal/issues/2769). See also next item.
+
+----
+
 * Add `candidate:`-prefix as [syntax sugar to expand to URL for package candidates](https://github.com/haskell/cabal/issues/2769#issuecomment-131734203). E.g.
 
 
