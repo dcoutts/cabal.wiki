@@ -25,11 +25,12 @@ Mostly Cabal Hell and related.
 
   The idea here is to support package collections directly in our infrastructure. Currently package collections like stackage are implemented indirectly by specially crafted `cabal.config` files. Collections are also to be distributed via hackage, allowing anyone to define and distribute collections.
 
-  A [specification] was posted to the libraries list recently. There is also some prototype code available for cabal-install. The cabal-install code adds solver support and allows for set-like operations on collections. Nothing has been started yet for `hackage-server`.
+  A [specification] was posted to the libraries list recently. There is also some [prototype code] available for cabal-install. The cabal-install code adds solver support and allows for set-like operations on collections. Nothing has been started yet for `hackage-server`.
 
   This is an important feature since package collections are one of the two big solutions to cabal hell. This is not a huge project. There's probably enough for two people to work on the client side and two on the server side.
 
 [specification]: https://mail.haskell.org/pipermail/cabal-devel/2015-July/010214.html
+[prototype code]: https://github.com/haskell/cabal/tree/package-collections
 
 ----
 
@@ -48,7 +49,7 @@ Mostly Cabal Hell and related.
     * a UI that does the necessary prerequisite steps, e.g. `cabal build` will always configure and build dependencies if necessary
     * react automatically to changes in `.cabal` and config files, e.g. `cabal build` just does the right thing
 
-  There is existing code that's good enough to dog-food, i.e. it can build Cabal + cabal-install and their dependencies. There is lots to do:
+  There is [existing code] that's good enough to dog-food, i.e. it can build Cabal + cabal-install and their dependencies. There is lots to do:
 
     * The existing code needs to be extended and made more mature so that it can replace the existing code paths.
     * Building on top of the new `cabal build` code to support `cabal {repl,test,run,haddock}` etc.
@@ -57,6 +58,7 @@ Mostly Cabal Hell and related.
     * Adjusting `cabal configure` for a stateless UI style.
     * Merging code into the main branch.
 
+[existing code]: https://github.com/haskell/cabal/tree/nix-local-build
 
 # More modest projects
 
@@ -84,9 +86,12 @@ Mostly Cabal Hell and related.
 
   The existing parser has no formal grammar, has terrible error messages and is sometimes very slow and memory hungry. In large part this is because ReadP is a terrible parser. Now that the ghc library no longer depends on the Cabal library, Cabal is now allowed to depend on parsec.
 
-  The Cabal parser is two-stage, outline then individual fields. This approach will remain. There is a prototype new parser (with a grammar!) using parsec for the outline phase which has had some significant testing (the new grammar only rejects a very small number of old quirky `.cabal` files). This new parser needs to be integrated and tested further. Additionally the infrastructure for parsing the individual fields needs to be rewritten to use parsec. There is also a proposal for a new more flexible AST for cabal files. 
+  The Cabal parser is two-stage, outline then individual fields. This approach will remain. There is a [prototype new parser] (with a grammar!) using parsec for the outline phase which has had some significant testing (the new grammar only rejects a very small number of old quirky `.cabal` files). This new parser needs to be integrated and tested further. Additionally the infrastructure for parsing the individual fields needs to be rewritten to use parsec. There is also [experimental code] for a new more flexible AST for cabal files. 
 
   Further future goals would be to preserve more information in the parser so that editing and re-saving `.cabal` files becomes possible, preserving layout and comments.  
+
+[prototype new parser]: https://github.com/haskell/cabal/tree/experiment-parser
+[experimental code]: https://github.com/haskell/cabal/tree/experiment-ast
 
 ----
 
