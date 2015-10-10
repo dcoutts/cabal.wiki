@@ -95,3 +95,14 @@ Mostly Cabal Hell and related.
   `cabal {build,test,bench}` already automatically re`configure`s. Extend the automatism by adding convenience `--install-dependencies`/`--dependencies-install` flags (which can be abbreviated to e.g. `--install` or maybe `--dep`) to `cabal {build,test,bench}`. Maybe have a configuration setting in `~/.cabal/config` to enable this mode of operation by default (as it's too controversial to have this on by default for everyone, so give people a choice and postpone a change of default till there's consensus to change)
 
   Note: this is about adding this feature within the existing cabal-install code, not in the ongoing nix-style local builds branch. That branch already does this, but that branch will not be completed for a while longer.
+
+----
+
+* Add `candidate:`-prefix as [syntax sugar to expand to URL for package candidates](https://github.com/haskell/cabal/issues/2769#issuecomment-131734203). E.g.
+
+
+        cabal install candidate:girella-1.0.0
+
+  would expand to
+
+      cabal install http://hackage.haskell.org/package/girella-1.0.0/candidate/girella-1.0.0.tar.gz
