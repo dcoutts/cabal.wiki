@@ -11,7 +11,7 @@ Mostly Cabal Hell and related.
 
 * Enabling Cabal library refactoring
 
-  The Cabal library has some strong stability constraints that have prevented us from making certain kids of cleanups that would break APIs. In particular `Setup.hs` scripts historically had no mechanism to say which version of the Cabal library they needed.
+  The Cabal library has some strong stability constraints that have prevented us from making certain kinds of cleanups that would break APIs. In particular `Setup.hs` scripts historically had no mechanism to say which version of the Cabal library they needed.
 
   Now they do. We can build on this work to *automatically* make all old `Setup.hs` scripts implicitly depend on say `Cabal < 2.0` which then gives us the opportunity to make significant refactorings that will simplify Cabal and let us add new features more sanely.
 
