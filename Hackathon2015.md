@@ -86,7 +86,7 @@ Mostly Cabal Hell and related.
 
   The existing parser has no formal grammar, has terrible error messages and is sometimes very slow and memory hungry. In large part this is because ReadP is a terrible parser. Now that the ghc library no longer depends on the Cabal library, Cabal is now allowed to depend on parsec.
 
-  The Cabal parser is two-stage, outline then individual fields. This approach will remain. There is a [prototype new parser] (with a grammar!) using parsec for the outline phase which has had some significant testing (the new grammar only rejects a very small number of old quirky `.cabal` files). This new parser needs to be integrated and tested further. Additionally the infrastructure for parsing the individual fields needs to be rewritten to use parsec. There is also [experimental code] for a new more flexible AST for cabal files. 
+  The Cabal parser is two-stage, outline then individual fields. This approach will remain. There is a [prototype new parser](https://github.com/haskell/cabal/tree/experiment-parser) (with a grammar!) using parsec for the outline phase which has had some significant testing (the new grammar only rejects a very small number of old quirky `.cabal` files). This new parser needs to be integrated and tested further. Additionally the infrastructure for parsing the individual fields needs to be rewritten to use parsec. There is also [experimental code] for a new more flexible AST for cabal files. 
 
   Further future goals would be to preserve more information in the parser so that editing and re-saving `.cabal` files becomes possible, preserving layout and comments.  
 
