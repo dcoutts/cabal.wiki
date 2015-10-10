@@ -4,7 +4,7 @@ This is a page to collect ideas for Cabal/Hackage hacking tasks/mini-projects fo
 
 Feel free to expand individual bullet points into full (linked) pages or tickets/issues.
 
-# Strategicly important projects
+# Strategically important projects
 Mostly Cabal Hell and related.
 
 ----
