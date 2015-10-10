@@ -115,3 +115,7 @@ Mostly Cabal Hell and related.
   would expand to
 
       cabal install http://hackage.haskell.org/package/girella-1.0.0/candidate/girella-1.0.0.tar.gz
+
+# Useful links
+
+ * [Guide to the Cabal source code](https://github.com/haskell/cabal/wiki/Source-Guide)
