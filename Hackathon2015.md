@@ -82,7 +82,7 @@ Mostly Cabal Hell and related.
 
 ----
 
-* Rewrite of the `.cabal` file parser and AST.
+* Rewrite of the `.cabal` file parser and AST. [`#2865`](https://github.com/haskell/cabal/issues/2865)
 
   The existing parser has no formal grammar, has terrible error messages and is sometimes very slow and memory hungry. In large part this is because ReadP is a terrible parser. Now that the ghc library no longer depends on the Cabal library, Cabal is now allowed to depend on parsec.
 
