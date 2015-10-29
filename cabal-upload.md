@@ -22,8 +22,8 @@ Here USERNAME and PASSWORD are your credentials for the
 You can store your Hackage login in your config file (`cabal --help` 
 will tell you where it is) using the format:
 
-    hackage-username: foo
-    hackage-password: bar
+    username: foo
+    password: bar
 
 ## TODO
 
